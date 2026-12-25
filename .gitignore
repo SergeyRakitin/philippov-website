@@ -23,7 +23,7 @@ Thumbs.db
 .vscode/
 .idea/
 
-# temp (отчёты GenUI, скриншоты playwright, черновики)
+# temp (HTML-отчёты, скриншоты playwright, черновики)
 temp/
 .playwright-mcp/
 
